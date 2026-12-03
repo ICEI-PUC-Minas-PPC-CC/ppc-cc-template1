@@ -23,15 +23,15 @@
 
 # Documentação
 
-<li><a href="docs/README.md"> Documentação </a></li>
+<a href="docs/README.md"> Documentação </a>
 
 
 # Apresentação
 
-<li><a href="presentation/README.md"> Apresentação </a></li>
+<a href="presentation/README.md"> Apresentação </a>
 
 
 # Código
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+<a href="src/README.md"> Código Fonte</a>
 
