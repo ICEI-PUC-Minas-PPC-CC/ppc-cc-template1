@@ -18,6 +18,9 @@
 - Mestre Yoda
 
 
+<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
+
+
 # Documentação
 
 <li><a href="docs/README.md"> Documentação </a></li>
@@ -32,5 +35,3 @@
 
 <li><a href="src/README.md"> Código Fonte</a></li>
 
-
-<i>Os conteúdos a serem entregues são alinhados com o professor da disciplina.</i>
