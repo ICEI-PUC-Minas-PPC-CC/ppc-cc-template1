@@ -17,8 +17,7 @@
 
 - Mestre Yoda
 
-
-
+<BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
 
 
