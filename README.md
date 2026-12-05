@@ -1,21 +1,20 @@
-# TÍTULO DO PROJETO
+# Animação 3D com Captura de Movimento (Motion Capture) no Blender
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
 `Disciplina: NOME DA DISCIPLINA`
 
-`20XX - Semestre XX`
+`2026 - Semestre 02`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Nadya Eduarda Novaes Muniz ( nadyamuniz21 - nadyamuniz21@gmail.com)
+- Lana Mara Quintiliano Pereira (lanaq24 - lana.6584881@gmail.com)
+
 
 ## Professor
 
-- Mestre Yoda
+- Will Machado
 
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
